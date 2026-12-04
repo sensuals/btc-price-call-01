@@ -15,12 +15,12 @@ input: the same bytes are written on every run.
 import os
 
 LINE = (
-    "$49,800 on Dec 5 at 21:00 WIB (14:00 UTC): BTC closed "
-    "below its $52,884 realized price, yet dip-buyers crowd "
-    "leveraged longs (funding +0.008%, long/short 3.66); "
-    "losing $50,730 stops them out through the $50,000 put "
-    "wall in thin weekend trade. Reclaiming $52,884 voids "
-    "this."
+    "$49,927 on Dec 5 at 21:00 WIB (14:00 UTC): BTC closed "
+    "below its $52,884 realized price, yet longs crowd "
+    "(funding +0.009%, long/short 3.66). Losing $50,730 "
+    "stops them out; half the $8,910 flush off the $54,382 "
+    "bounce lands here, under the $50,000 put wall. "
+    "Reclaim $52,884: void."
 )
 MAX_CHARS = 280
 
