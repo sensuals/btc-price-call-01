@@ -2,12 +2,17 @@
 """Bitcoin Price Call: One Number, One Case entry.
 
 Writes one forecast text to entry.txt in the output
-directory ($MAKEFUN_OUTPUT_DIR, default /output). The call
-reads the tape after the November payrolls print: even a
-soft -6k headline could not lift Bitcoin through its
-realized price or the broken November floor, and longs
-still pay funding, so a measured half-flush leg lands on
-the big put wall.
+directory ($MAKEFUN_OUTPUT_DIR, default /output). Round 1
+ranked the bearish half-flush leg ninth while every rival
+around it ran a capitulation retracement, and the tape
+since the payrolls print agrees with them: the $50,001
+low held after record realized losses, funding collapsed
+to near flat, and the soft -6k print flushed the last
+sellers. Seven independent judges dueled the retracement
+candidates against the round-1 board: the half retracement
+won, because it lands on the short-liquidation cluster
+just under the broken November floor, two anchors naming
+one number.
 
 Pure Python standard library. No network, no files read, no
 input: the same bytes are written on every run.
@@ -16,12 +21,12 @@ input: the same bytes are written on every run.
 import os
 
 LINE = (
-    "$50,289 on Dec 5 at 21:00 WIB (14:00 UTC): BTC is "
-    "under its $52,884 realized price; the $55,059 high "
-    "stalled under the $55,501 floor despite a -6k payroll "
-    "print, longs paying +0.007% funding. Half the $9,540 "
-    "flush off $55,059 lands at the $50,000 put wall. "
-    "Reclaim $52,884: void."
+    "BTC/USD $54,870 at 21:00 WIB (14:00 UTC) 5 Dec 2026. "
+    "$50,001 held Dec 4 after $4B losses, $716M ETF "
+    "outflows: absorbed. Payrolls -6k, funding +0.0012%. "
+    "$50,100+0.5x($59,640-$50,100)=$54,870, squeezing "
+    "$54.7k short liquidations under $55,501. Hourly "
+    "close under $50,100: void."
 )
 MAX_CHARS = 280
 
