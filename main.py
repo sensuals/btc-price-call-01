@@ -3,10 +3,11 @@
 
 Writes one forecast text to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output). The call
-reads the tape after the quantum-scare flush: Bitcoin
-closed under its realized price while leveraged dip-buyers
-crowded back into longs, so the flush low is a tripwire
-over the big put wall rather than a floor.
+reads the tape after the November payrolls print: even a
+soft -6k headline could not lift Bitcoin through its
+realized price or the broken November floor, and longs
+still pay funding, so a measured half-flush leg lands on
+the big put wall.
 
 Pure Python standard library. No network, no files read, no
 input: the same bytes are written on every run.
@@ -15,11 +16,11 @@ input: the same bytes are written on every run.
 import os
 
 LINE = (
-    "$49,927 on Dec 5 at 21:00 WIB (14:00 UTC): BTC closed "
-    "below its $52,884 realized price, yet longs crowd "
-    "(funding +0.009%, long/short 3.66). Losing $50,730 "
-    "stops them out; half the $8,910 flush off the $54,382 "
-    "bounce lands here, under the $50,000 put wall. "
+    "$50,289 on Dec 5 at 21:00 WIB (14:00 UTC): BTC is "
+    "under its $52,884 realized price; the $55,059 high "
+    "stalled under the $55,501 floor despite a -6k payroll "
+    "print, longs paying +0.007% funding. Half the $9,540 "
+    "flush off $55,059 lands at the $50,000 put wall. "
     "Reclaim $52,884: void."
 )
 MAX_CHARS = 280
