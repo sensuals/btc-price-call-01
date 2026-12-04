@@ -16,11 +16,11 @@ import os
 
 LINE = (
     "$49,800 on Dec 5 at 21:00 WIB (14:00 UTC): BTC closed "
-    "below its $52,884 realized price while leveraged "
-    "dip-buyers crowd longs (funding +0.008%, long/short "
-    "3.66), so losing the $50,730 low breaks the $50,000 "
-    "put wall in thin weekend trade. Reclaiming $52,884 "
-    "voids this."
+    "below its $52,884 realized price, yet dip-buyers crowd "
+    "leveraged longs (funding +0.008%, long/short 3.66); "
+    "losing $50,730 stops them out through the $50,000 put "
+    "wall in thin weekend trade. Reclaiming $52,884 voids "
+    "this."
 )
 MAX_CHARS = 280
 
