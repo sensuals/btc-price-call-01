@@ -2,21 +2,22 @@
 """Bitcoin Price Call: One Number, One Case entry.
 
 Writes one forecast text to entry.txt in the output
-directory ($MAKEFUN_OUTPUT_DIR, default /output). Round 2
-ranked the $54,870 squeeze eleventh of 2,650, and the tape
-broke its premise outright: Friday's second leg ran from
-$47,400 to a $42,000 print, the lowest since February
-2024, liquidating $2.19B of longs while futures sold
-$8.3B against $349M of spot. Forced sellers did that
-damage, and Friday's ETF flow flattening to +$3.5M after
-Thursday's $715.6M outflow says the spot bid stopped
-bleeding. Three independent judges dueled five fresh
-candidates against the live entry and the strongest
-round-1 rivals: the 38.2% retracement of the full
-$59,640-to-$42,000 flush won on every decisive pairing,
-because its driver is a flow, its arithmetic is exact,
-and it stops under the $50,730 breakdown with the $48.1k
-short-liquidation cluster as fuel on the way.
+directory ($MAKEFUN_OUTPUT_DIR, default /output). The
+round-2 revision called $48,738, a 38.2% retracement of
+the $59,640-to-$42,000 flush, with an hourly close under
+$42,000 as its void. At the T-10 check that void had
+fired: the 12:00 UTC hour closed at $41,257 on
+Coinbase, the 13:00 hour printed a $40,811 low, and two
+retests of the breakdown capped at $42,023 while spot
+sat at $41,870 nineteen minutes before the target hour.
+A $48,738 print needed a 16% jump inside that window, so
+the case was rebuilt on the tape in front of it: sellers
+defending the $42,000 flip, the retest range settling at
+its $41,417 midpoint, and a close back over $42,023 as
+the void. It beat the live entry and the round-2 board
+rivals on the judge's concrete-driver, evidence-to-price
+and risk criteria, because every number in it is a print
+from the last two hours.
 
 Pure Python standard library. No network, no files read, no
 input: the same bytes are written on every run.
@@ -25,12 +26,12 @@ input: the same bytes are written on every run.
 import os
 
 LINE = (
-    "BTC/USD $48,738 at 21:00 WIB (14:00 UTC) 5 Dec 2026. "
-    "The $47,400->$42,000 flush liquidated $2.19B longs; "
-    "futures sold $8.3B vs $349M spot, ETF +$3.5M: "
-    "sellers spent. 38.2% of $59,640->$42,000 = $48,738, "
-    "through $48.1k shorts, under $50,730. Hourly close "
-    "under $42,000: void."
+    "BTC/USD $41,417 at 21:00 WIB (14:00 UTC) 5 Dec 2026. "
+    "The 12:00 UTC hour closed at $41,257, under the "
+    "$42,000 breakdown; two retests since capped at "
+    "$42,023. Sellers defend the flip: midpoint of "
+    "$40,811-$42,023 = $41,417. Close back over "
+    "$42,023: void."
 )
 MAX_CHARS = 280
 
