@@ -2,17 +2,21 @@
 """Bitcoin Price Call: One Number, One Case entry.
 
 Writes one forecast text to entry.txt in the output
-directory ($MAKEFUN_OUTPUT_DIR, default /output). Round 1
-ranked the bearish half-flush leg ninth while every rival
-around it ran a capitulation retracement, and the tape
-since the payrolls print agrees with them: the $50,001
-low held after record realized losses, funding collapsed
-to near flat, and the soft -6k print flushed the last
-sellers. Seven independent judges dueled the retracement
-candidates against the round-1 board: the half retracement
-won, because it lands on the short-liquidation cluster
-just under the broken November floor, two anchors naming
-one number.
+directory ($MAKEFUN_OUTPUT_DIR, default /output). Round 2
+ranked the $54,870 squeeze eleventh of 2,650, and the tape
+broke its premise outright: Friday's second leg ran from
+$47,400 to a $42,000 print, the lowest since February
+2024, liquidating $2.19B of longs while futures sold
+$8.3B against $349M of spot. Forced sellers did that
+damage, and Friday's ETF flow flattening to +$3.5M after
+Thursday's $715.6M outflow says the spot bid stopped
+bleeding. Three independent judges dueled five fresh
+candidates against the live entry and the strongest
+round-1 rivals: the 38.2% retracement of the full
+$59,640-to-$42,000 flush won on every decisive pairing,
+because its driver is a flow, its arithmetic is exact,
+and it stops under the $50,730 breakdown with the $48.1k
+short-liquidation cluster as fuel on the way.
 
 Pure Python standard library. No network, no files read, no
 input: the same bytes are written on every run.
@@ -21,12 +25,12 @@ input: the same bytes are written on every run.
 import os
 
 LINE = (
-    "BTC/USD $54,870 at 21:00 WIB (14:00 UTC) 5 Dec 2026. "
-    "$50,001 held Dec 4 after $4B losses, $716M ETF "
-    "outflows: absorbed. Payrolls -6k, funding +0.0012%. "
-    "$50,100+0.5x($59,640-$50,100)=$54,870, squeezing "
-    "$54.7k short liquidations under $55,501. Hourly "
-    "close under $50,100: void."
+    "BTC/USD $48,738 at 21:00 WIB (14:00 UTC) 5 Dec 2026. "
+    "The $47,400->$42,000 flush liquidated $2.19B longs; "
+    "futures sold $8.3B vs $349M spot, ETF +$3.5M: "
+    "sellers spent. 38.2% of $59,640->$42,000 = $48,738, "
+    "through $48.1k shorts, under $50,730. Hourly close "
+    "under $42,000: void."
 )
 MAX_CHARS = 280
 
